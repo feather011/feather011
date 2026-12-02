@@ -16,7 +16,7 @@
 
 <h1 align="center">FeaTher</h1>
 
-<p align="center"><strong>【AI-Nativer】</strong></p>
+<p align="center"><strong>一位AI-Nativer</strong></p>
 
 
 
