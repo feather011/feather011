@@ -14,7 +14,7 @@
   <img src="./assets/mascot.svg" width="230" alt="吉祥物">
 </p>
 
-<h1 align="center">【你的名字】</h1>
+<h1 align="center">FeaTher</h1>
 
 <p align="center"><strong>【一句话定位:你在造什么,给谁造】</strong></p>
 
