@@ -4,13 +4,14 @@
   用法:
   1. 把所有 【】里的内容换成你自己的
   2. 占位没填之前可以直接删掉整行 / 整段
-  3. 吉祥物在 assets/mascot.svg,可换成任意图片(改 src 和 width 即可)
+  3. 吉祥物在 assets/mascot.svg(全身版),可换成任意图片(改 src 和 width 即可)
+     assets/mascot-head.svg 是头部特写版,把 src 改一下就能切换
 
   不想暴露真实信息时,把这一整块注释删掉即可。
 -->
 
 <p align="center">
-  <img src="./assets/mascot.svg" width="240" alt="吉祥物">
+  <img src="./assets/mascot.svg" width="230" alt="吉祥物">
 </p>
 
 <h1 align="center">【你的名字】</h1>
