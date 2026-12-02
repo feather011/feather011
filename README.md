@@ -16,9 +16,9 @@
 
 <h1 align="center">FeaTher</h1>
 
-<p align="center"><strong>【一句话定位:你在造什么,给谁造】</strong></p>
+<p align="center"><strong>【AI-Nativer】</strong></p>
 
-<p align="center"><sub>【English one-liner — 同一句话的英文版】</sub></p>
+
 
 ---
 
